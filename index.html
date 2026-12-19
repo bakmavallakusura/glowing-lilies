@@ -2,29 +2,125 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Glowing Lilies</title>
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      background: #040203;
-      min-height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      overflow: hidden;
-    }
-    video {
-      width: 100%;
-      height: 100vh;
-      object-fit: contain;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Özür Çiçeği 🌸</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: #090308;
+  color: white;
+  font-family: Georgia, serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+video {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.65;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(10,0,10,0.15),
+    rgba(10,0,10,0.85)
+  );
+}
+
+.message {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 30px 24px;
+  max-width: 550px;
+  animation: appear 2s ease;
+}
+
+h1 {
+  color: #ffb6d9;
+  font-size: 36px;
+  margin-bottom: 25px;
+  text-shadow: 0 0 20px #ff4da6;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.9;
+  color: #fff0f7;
+}
+
+.heart {
+  font-size: 35px;
+  margin-top: 25px;
+  animation: pulse 1.5s infinite;
+}
+
+.signature {
+  margin-top: 25px;
+  color: #ffb6d9;
+  font-style: italic;
+  font-size: 17px;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(25px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+  50% { transform: scale(1.2); }
+}
+</style>
 </head>
+
 <body>
-  <video autoplay muted loop playsinline>
-    <source src="video/glowing_lilies.mp4" type="video/mp4">
-  </video>
+
+<video autoplay muted loop playsinline>
+  <source src="video/glowing_lilies.mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+<div class="message">
+  <h1>Özür Çiçeği 🌸</h1>
+
+  <p>
+    Aishe'm,<br><br>
+
+    Bazen kelimelerimi doğru seçemeyebiliyorum.
+    Bazen istemeden seni üzebiliyorum.
+    Ama bilmeni istediğim bir şey var:
+    Seni kırmak hiçbir zaman istemediğim bir şey.<br><br>
+
+    Sen benim hayatımdaki en güzel çiçeklerden birisin.
+    Bu çiçekler sana olan sevgimin küçük bir hatırası olsun.<br><br>
+
+    Eğer seni üzdüysem, gerçekten özür dilerim.
+    Seni çok seviyorum.
+  </p>
+
+  <div class="heart">❤️</div>
+
+  <div class="signature">
+    Her zaman senin,
+  </div>
+</div>
+
 </body>
 </html>
