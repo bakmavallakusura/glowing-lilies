@@ -4,6 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Özür Çiçeği 🌸</title>
 
 <style>
@@ -19,8 +20,8 @@ body {
   color: white;
   font-family: Georgia, serif;
   display: flex;
-  align-items: center;
   justify-content: center;
+  align-items: center;
   overflow: hidden;
 }
 
@@ -30,17 +31,14 @@ video {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  opacity: 0.65;
+  z-index: 0;
 }
 
 .overlay {
   position: fixed;
   inset: 0;
-  background: linear-gradient(
-    to bottom,
-    rgba(10,0,10,0.15),
-    rgba(10,0,10,0.85)
-  );
+  background: rgba(12, 2, 10, 0.58);
+  z-index: 1;
 }
 
 .message {
@@ -55,7 +53,7 @@ video {
 h1 {
   color: #ffb6d9;
   font-size: 36px;
-  margin-bottom: 25px;
+  margin-bottom: 28px;
   text-shadow: 0 0 20px #ff4da6;
 }
 
@@ -66,7 +64,7 @@ p {
 }
 
 .heart {
-  font-size: 35px;
+  font-size: 38px;
   margin-top: 25px;
   animation: pulse 1.5s infinite;
 }
@@ -74,17 +72,25 @@ p {
 .signature {
   margin-top: 25px;
   color: #ffb6d9;
+  font-size: 18px;
   font-style: italic;
-  font-size: 17px;
 }
 
 @keyframes appear {
-  from { opacity: 0; transform: translateY(25px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 @keyframes pulse {
-  50% { transform: scale(1.2); }
+  50% {
+    transform: scale(1.2);
+  }
 }
 </style>
 </head>
@@ -92,16 +98,17 @@ p {
 <body>
 
 <video autoplay muted loop playsinline>
-  <source src="video/glowing_lilies.mp4" type="video/mp4">
+  <source src="Video_2026_12_19_19_06_58.mp4" type="video/mp4">
 </video>
 
 <div class="overlay"></div>
 
 <div class="message">
+
   <h1>Özür Çiçeği 🌸</h1>
 
   <p>
-    Aishe'm,<br><br>
+    Aishe'm...<br><br>
 
     Bazen kelimelerimi doğru seçemeyebiliyorum.
     Bazen istemeden seni üzebiliyorum.
@@ -118,8 +125,9 @@ p {
   <div class="heart">❤️</div>
 
   <div class="signature">
-    Her zaman senin,
+    Her zaman senin...
   </div>
+
 </div>
 
 </body>
